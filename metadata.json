@@ -1,0 +1,6 @@
+{
+  "name": "Nort Financeiro",
+  "description": "Plataforma de controle de vendas, recebimentos e conciliação financeira para a Rede Sal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
